@@ -738,3 +738,4 @@ Thanks for your interest and contributions!
 ## Contributing
 
 Contributions are welcome! 🙌 Please read the [contributing guidelines](CONTRIBUTING.md) first. Let's build this list together!
+- [PagePulse](https://github.com/stunlist1/pagepulse) 📇 ☁️ - Autonomous web-page, price-drop, restock, and competitor/ToS change monitor with 15-minute Cloudflare Cron alerts, SSRF-protected live snapshots, structured diffs, Slack/Discord/HTTP webhooks, JSON/RSS feeds, A2A (/a2a), MCP (/mcp), and $0.01 USDC x402.
