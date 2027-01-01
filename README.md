@@ -759,3 +759,5 @@ Thanks for your interest and contributions!
 ## Contributing
 
 Contributions are welcome! 🙌 Please read the [contributing guidelines](CONTRIBUTING.md) first. Let's build this list together!
+
+- [StunList Agent Credit Bureau](https://credit.stunlist.com) - A2A agent providing independent trust scores (0-100, A+ to F) for AI-agent tools and x402 sellers before payment (`https://credit.stunlist.com/.well-known/agent-card.json`).
